@@ -244,6 +244,10 @@
   border-radius: 45rpx;
 }
 
+.foot .pay:after {
+  display: none;
+}
+
 .foot .buy-tip {
   text-align: center;
   font-size: 28rpx;

@@ -6,11 +6,11 @@ Page({
    */
   data: {
     configInfo: {
-      appName: 'Magic创意社',
-      companyName: '长沙阿迪拉网络科技有限公司',
-      address: '湖南省长沙市岳麓区桔子洲街道潇湘中路298号曙光泊岸锦园1期-1004 号-145号',
+      appName: '喵喵海报',
+      companyName: '长沙网领科技有限公司',
+      address: '湖南湘江新区麓谷街道岳麓西大道560号荣盛花语馨苑2号商业街1601',
     },
-    privacyUpdateDate: '2024年11月12日'
+    privacyUpdateDate: '2025年12月10日'
   },
 
   /**

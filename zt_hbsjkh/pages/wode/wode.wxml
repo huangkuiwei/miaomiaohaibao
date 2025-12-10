@@ -90,19 +90,19 @@
         <view>收益取现</view>
       </view>
     </view>
+    <view class="wode_content_item" style="border:none;">
+          <image class="wode_content_item_icon" src="../../resource/img/icon_wode_wx.png"></image>
+          <text class="wode_content_item_name">微信客服</text>
+          <text class="wode_content_item_arrow">></text>
+          <button open-type="contact"></button>
+    </view>
   </view>
   <view class="wode_content">
-    <view class="wode_content_item" bindtap="go_tel">
+    <!-- <view class="wode_content_item" bindtap="go_tel">
       <image class="wode_content_item_icon" src="../../resource/img/icon_wode_tel.png"></image>
       <text class="wode_content_item_name">联系电话</text>
       <text class="wode_content_item_arrow">{{info.tel}}</text>
-    </view>
-    <view class="wode_content_item" style="border:none;">
-      <image class="wode_content_item_icon" src="../../resource/img/icon_wode_wx.png"></image>
-      <text class="wode_content_item_name">微信客服</text>
-      <text class="wode_content_item_arrow">></text>
-      <button bindtap="openCustomerServiceChat"></button>
-    </view>
+    </view> -->
   </view>
 
   <view style="height: 60rpx;"></view>
@@ -125,7 +125,7 @@
       </view>
 
       <view class="protocol-tip">
-        欢迎来到magic创意社小程序，在使用我们的服务，确保您能正常体验小程序功能前，请仔细阅读
+        欢迎来到喵喵海报小程序，在使用我们的服务，确保您能正常体验小程序功能前，请仔细阅读
         <navigator open-type="navigate" url="/zt_hbsjkh/pages/protocol/protocol">《用户服务协议》</navigator>
         和
         <navigator open-type="navigate" url="/zt_hbsjkh/pages/privacy/privacy">《隐私政策》</navigator>
