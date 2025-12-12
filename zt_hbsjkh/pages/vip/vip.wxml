@@ -39,7 +39,7 @@
       <view style="flex-grow: 1;"></view>
 
       <view class="renew">
-        <image wx:if="{{ systemInfo.platform !== 'ios' }}" bindtap="renewManage" mode="widthFix" src="../../resource/img/renew-icon.png"></image>
+        <!-- <image wx:if="{{ systemInfo.platform !== 'ios' }}" bindtap="renewManage" mode="widthFix" src="../../resource/img/renew-icon.png"></image> -->
         <text wx:if="{{(member.vip!=0)&&(member.vip!=4)}}">{{member.vipendtime}}会员到期</text> 
       </view>
     </view>
@@ -54,68 +54,33 @@
       </view> -->
 
         <view class="vip-list">
+          <view class="{{cur_select==0?'vip_content_item':'vip_content_item_off'}}" data-index="0" bindtap="change_select">
+            <!-- <image src="{{fenxiao.yuekaicon}}" style="width:678rpx;height:160rpx;position: absolute;"></image> -->
+            <image src="{{fenxiao.yuekalogos}}"></image>
+            <view class="vip_content_item_right">
+              <view class="name">{{fenxiao.yuekaname==''?'月卡会员':fenxiao.yuekaname}}</view>
+              <view class="price">
+                <text>{{fenxiao.yuekajiage}}</text>元
+              </view>
+            </view>
+          </view>
           <view class="{{cur_select==1?'vip_content_item':'vip_content_item_off'}}" data-index="1" bindtap="change_select">
-            <!-- <image src="{{fenxiao.yuekaicon}}" style="width:678rpx;height:160rpx;position: absolute;"></image> -->
-            <image src="{{fenxiao.yuekalogos}}"></image>
+            <!-- <image src="{{fenxiao.jikaicon}}" style="width:680rpx;height:160rpx;position: absolute;"></image> -->
+            <image src="{{fenxiao.jikalogos}}"></image>
             <view class="vip_content_item_right">
-              <view class="name">创意会员包(包月)</view>
+              <view class="name">{{fenxiao.jikaname==''?'季卡会员':fenxiao.jikaname}}</view>
               <view class="price">
-                <text>25</text>元
+                <text>{{fenxiao.jikajiage}}</text>元
               </view>
             </view>
           </view>
-
           <view class="{{cur_select==2?'vip_content_item':'vip_content_item_off'}}" data-index="2" bindtap="change_select">
-            <!-- <image src="{{fenxiao.yuekaicon}}" style="width:678rpx;height:160rpx;position: absolute;"></image> -->
-            <image src="{{fenxiao.yuekalogos}}"></image>
-            <view class="vip_content_item_right">
-              <view class="name">创意会员包(连续包月)</view>
-              <view class="price">
-                <text>19.9</text>元
-              </view>
-            </view>
-          </view>
-
-          <view class="{{cur_select==3?'vip_content_item':'vip_content_item_off'}}" data-index="3" bindtap="change_select">
-            <!-- <image src="{{fenxiao.jikaicon}}" style="width:680rpx;height:160rpx;position: absolute;"></image> -->
-            <image src="{{fenxiao.jikalogos}}"></image>
-            <view class="vip_content_item_right">
-              <view class="name">创意无限包(包月)</view>
-              <view class="price">
-                <text>35</text>元
-              </view>
-            </view>
-          </view>
-
-          <view class="{{cur_select==4?'vip_content_item':'vip_content_item_off'}}" data-index="4" bindtap="change_select">
-            <!-- <image src="{{fenxiao.jikaicon}}" style="width:680rpx;height:160rpx;position: absolute;"></image> -->
-            <image src="{{fenxiao.jikalogos}}"></image>
-            <view class="vip_content_item_right">
-              <view class="name">创意无限包(连续包月)</view>
-              <view class="price">
-                <text>29.9</text>元
-              </view>
-            </view>
-          </view>
-
-          <!-- <view class="{{cur_select==6?'vip_content_item':'vip_content_item_off'}}" data-index="6" bindtap="change_select"> -->
-          <!--   &lt;!&ndash; <image src="{{fenxiao.jikaicon}}" style="width:680rpx;height:160rpx;position: absolute;"></image> &ndash;&gt; -->
-          <!--   <image src="{{fenxiao.daylogos}}"></image> -->
-          <!--   <view class="vip_content_item_right"> -->
-          <!--     <view class="name">一日体验</view> -->
-          <!--     <view class="price"> -->
-          <!--       <text>0.8</text>元 -->
-          <!--     </view> -->
-          <!--   </view> -->
-          <!-- </view> -->
-
-          <view class="{{cur_select==5?'vip_content_item':'vip_content_item_off'}}" data-index="5" bindtap="change_select">
-            <!-- <image src="{{fenxiao.jikaicon}}" style="width:680rpx;height:160rpx;position: absolute;"></image> -->
+            <!-- <image src="{{fenxiao.niankaicon}}" style="width:680rpx;height:160rpx;position: absolute;"></image> -->
             <image src="{{fenxiao.niankalogos}}"></image>
             <view class="vip_content_item_right">
-              <view class="name">创意会员包(包年)</view>
+              <view class="name">{{fenxiao.niankaname==''?'年卡会员':fenxiao.niankaname}}</view>
               <view class="price">
-                <text>198</text>元
+                <text>{{fenxiao.niankajiage}}</text>元
               </view>
             </view>
           </view>

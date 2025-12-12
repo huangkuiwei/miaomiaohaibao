@@ -1283,7 +1283,7 @@ Page({
               app.mlib.login(function(response){
                 that.inite2();
               })
-            }, 500)
+            }, 2000)
           });
           console.log('非预览模式');
         }
